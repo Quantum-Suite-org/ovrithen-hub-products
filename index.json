@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T10:58:21.691Z",
-  "count": 2,
+  "generated_at": "2026-12-10T11:30:40.238Z",
+  "count": 3,
   "packages": [
     {
       "uid": "tester123.test-5",
@@ -28,6 +28,19 @@
       "path": "local/t/tester123/microtools-mcp-2/local-mcp.json",
       "verified": false,
       "last_verified_at": "2026-11-28T10:58:21.691Z"
+    },
+    {
+      "uid": "tester123.test",
+      "label": "tester123.test",
+      "owner": "tester123",
+      "name": "test",
+      "kind": "local",
+      "title": "test",
+      "description": "test file editing mcp",
+      "version": "1.0.0",
+      "path": "local/t/tester123/test/local-mcp.json",
+      "verified": false,
+      "last_verified_at": "2026-12-10T11:30:40.238Z"
     }
   ]
 }
