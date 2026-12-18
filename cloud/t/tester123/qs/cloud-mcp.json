@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "uid": "tester123.qs",
+  "owner": "tester123",
+  "name": "qs",
+  "kind": "cloud",
+  "title": "qs",
+  "page": "https://ovrithen-hub-mcp.pages.dev/get/tester123/qs",
+  "description": "test for cloud",
+  "logo": "https://www.quantum-suite.work.gd/favicon.ico",
+  "version": "1.0.0",
+  "categories": [
+    "cloud",
+    "test"
+  ],
+  "source": {
+    "url": "https://www.quantum-suite.work.gd/mcp"
+  },
+  "verification": {
+    "method": "dns",
+    "domain": "www.quantum-suite.work.gd"
+  },
+  "security": {
+    "scan": "pending"
+  },
+  "published_at": "2026-12-18T15:00:40.647Z",
+  "last_verified_at": "2026-12-18T15:01:27.914Z",
+  "status": "listed"
+}
