@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T10:03:43.002Z",
+  "updated_at": "2026-12-18T10:03:48.490Z",
   "count": 1,
   "packages": [
     {
@@ -16,7 +16,7 @@
           "version": "1.0.0",
           "status": "yanked",
           "published_at": "2026-11-28T09:55:55.948Z",
-          "yanked_at": "2026-12-18T10:03:43.002Z"
+          "yanked_at": "2026-12-18T10:03:48.490Z"
         }
       ]
     }
