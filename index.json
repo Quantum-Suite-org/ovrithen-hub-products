@@ -1,21 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T11:30:40.238Z",
-  "count": 3,
+  "generated_at": "2026-12-18T10:03:43.002Z",
+  "count": 2,
   "packages": [
-    {
-      "uid": "tester123.test-5",
-      "label": "tester123.test-5",
-      "owner": "tester123",
-      "name": "test-5",
-      "kind": "skill",
-      "title": "test",
-      "description": "test",
-      "version": "1.0.0",
-      "path": "skills/t/tester123/test-5/skill.json",
-      "verified": false,
-      "last_verified_at": "2026-11-28T10:33:22.525Z"
-    },
     {
       "uid": "tester123.microtools-mcp-2",
       "label": "tester123.microtools-mcp-2",
