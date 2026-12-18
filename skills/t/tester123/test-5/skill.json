@@ -21,5 +21,13 @@
   },
   "published_at": "2026-11-28T09:55:55.948Z",
   "last_verified_at": "2026-11-28T10:33:22.525Z",
-  "status": "listed"
+  "status": "yanked",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "yanked",
+      "published_at": "2026-11-28T09:55:55.948Z",
+      "yanked_at": "2026-12-18T10:03:43.002Z"
+    }
+  ]
 }
