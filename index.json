@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T15:01:41.624Z",
-  "count": 3,
+  "generated_at": "2026-12-19T15:38:32.744Z",
+  "count": 4,
   "packages": [
     {
       "uid": "tester123.qs",
@@ -41,6 +41,19 @@
       "path": "local/t/tester123/test/local-mcp.json",
       "verified": false,
       "last_verified_at": "2026-12-10T11:30:40.238Z"
+    },
+    {
+      "uid": "tester123.test-notes",
+      "label": "tester123.test-notes",
+      "owner": "tester123",
+      "name": "test-notes",
+      "kind": "local",
+      "title": "Test notes",
+      "description": "A local test MCP server for the Ovrithen Hub upload check.",
+      "version": "1.0.0",
+      "path": "local/t/tester123/test-notes/local-mcp.json",
+      "verified": false,
+      "last_verified_at": "2026-12-19T15:38:32.744Z"
     }
   ]
 }
